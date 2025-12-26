@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+         body{font-family: italiana;font-size: 50px;}
+        footer{
+            background-color: #017BC6; 
+        }
+        .footer-container{ display: flex; background-color: #017BC6;
+        justify-content: space-between;padding:40px 5% ; color: white;
+        flex-wrap:wrap ; gap: 20px;
+    border-bottom: 1px solid black; padding-bottom: 20px;}
+    .footer-logo-section {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-basis: 200px;
+}
+.logo-placeholder {
+    /* Styles for the complex logo shape are omitted, a simple div placeholder is used */
+    width: 100px;
+    height: 100px;
+
+    margin-bottom: 10px;
+}
+.footer-links-section h4,
+.footer-contact-section h4 {
+    margin-top: 0;
+    margin-bottom: 15px;color: white;
+    font-weight: bold;
+}
+.footer-links-section ul {
+    list-style: none;color: white;
+    padding: 0;
+    margin: 0;
+}
+.footer-links-section ul li a,
+.footer-contact-section .contact-item span {
+    text-decoration: none;color: white;
+   
+    display: block;
+    margin-bottom: 8px;
+    font-size: 0.9em;
+}
+
+@media screen and (min-width:576px)
+{ .footer-container{width: 80%;}
+    
+}
+@media screen and (min-width: 992px) {
+  .footer-container {
+    width: 70%;}}
+@media screen and (min-width: 1200px) {
+  .footer-container {
+    width: 90%;}}
+    </style>
+</head>
+<body>
+    <div class="footer-container">
+        <div class="footer-logo-section">
+            <div class="logo-placeholder"><img src="logo.PNG" alt="logo" width="150px" height="150px"></div>
+        </div>
+        <div class="footer-links-section">
+            <h1>Magizh Builders</h1>
+        </div>
+         <div class="footer-links-section">
+           <h4>Pricing</h4>
+           <ul>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Add Properties</a></li>
+           </ul>
+        </div>
+        <div class="footer-links-section">
+           <h4>Legal</h4>
+           <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Licence Agreement</a></li>
+             <li><a href="#">Terms of use</a></li>
+            <li><a href="#">Cookie Policy</a></li>
+           </ul>
+        </div>
+         <div class="footer-contact-section">
+                <h4>Get in Touch</h4>
+                <div class="contact-item">
+                    <span>39, Kodambakkam Road , <br>Ethiraj nagar, west mmbalam <br>Chennai-600033.</span>
+                </div>
+                <div class="contact-item">
+                    <span>91+3894827403</span>
+                </div>
+                <div class="contact-item">
+                    <span>info@magizhbuilders.com</span>
+                </div>
+            </div>
+    </div>
+</body>
+</html>

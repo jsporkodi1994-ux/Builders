@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <title>Document</title>
+    <style>
+        .card-container {
+    display: flex; /* Arranges cards side-by-side */
+    gap: 20px; /* Spacing between the cards */
+    flex-wrap: wrap; /* Allows cards to wrap on smaller screens */
+    justify-content: center;
+}
+
+.card {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5); /* Adds a subtle shadow */
+    padding: 30px;
+    width: 250px; /* Fixed width for each card */
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px); /* Slight lift effect on hover */
+}
+
+.icon-placeholder {
+    font-size: 50px;
+    color: #333;
+    margin-bottom: 20px;
+    border: 2px solid #333;
+    border-radius: 50%;
+    width: 80px;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+h3 {
+    margin: 0 0 10px 0;
+    color: #333;
+}
+
+p {
+    margin: 0 0 20px 0;
+    color: #666;
+}
+
+.apply-btn {
+    display: inline-block;
+    background-color: #004dff; /* Blue background */
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.apply-btn:hover {
+    background-color: #003bbd;
+}
+
+/* Responsive design for small screens */
+@media (max-width: 600px) {
+    .card-container {
+        flex-direction: column; /* Stacks cards vertically */
+        align-items: center;
+    }
+}
+ .column {
+            border: 1px solid transparent; box-shadow: 2px lightgray;border-radius: 10px;
+  float: left;
+  width: 60%;
+  padding: 10px;
+   /* Should be removed. Only for demonstration */
+}
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+.container {
+    display: flex;
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 40px;
+}
+
+.image-grid {
+    display: grid;
+    /* Defines a 2x2 grid with equal spacing */
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 20px;
+    flex-basis: 60%; /* Takes up 60% of the container width */
+}
+
+.image-box img {
+    /* Ensures images fill their grid area without distortion */
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 5px; /* Optional: adds subtle rounded corners */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Optional: adds shadow */
+}
+
+.text-content {
+    flex-basis: 40%; /* Takes up 40% of the container width */
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Centers text vertically */
+    padding: 20px;
+}
+
+h1 {
+    font-size: 2.5em;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+p {
+    font-size: 1.1em;
+    color: #666;
+    line-height: 1.5;
+}
+
+/* Basic responsiveness for smaller screens */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column; /* Stack sections vertically */
+        gap: 20px;
+    }
+
+    .image-grid {
+        grid-template-columns: 1fr; /* Stack images vertically in a single column */
+    }
+
+    .text-content {
+        padding: 0;
+    }
+}
+.careers{padding: 30px;}
+
+ h1,h4,p{ text-align: center;}
+    </style>
+   
+</head>
+<body>
+    <div id="header-placeholder"></div>
+    <div class="careers">
+        <img src="career.PNG" alt="career" width="100%">
+        <h1> Create Your Destiny with </h1>
+        <h1>Magizh Builders</h1>
+        <p>Join us to Craft exceptional homes and create lasting impression.Explore current openings grow with us today.</p>
+        <h4>HR</h4>
+        <h4>Vasanth Kumar</h4>
+
+        <div class="card-container">
+            <div class="row">
+                <div class="column">
+        <!-- Card 1 -->
+                     <div class="card">
+                        <div class="icon-placeholder">
+                <!-- User icon -->
+                            <i class="fa fa-user"></i>
+                        </div>
+                        <div class="content">
+                            <h3>Admin</h3>
+                         <p>Chennai</p>
+                            <a href="#" class="apply-btn">Apply Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="column">    
+        <!-- Card 2 -->
+                    <div class="card">
+                        <div class="icon-placeholder">
+                <!-- User icon -->
+                            <i class="fa fa-user"></i>
+                        </div>
+                        <div class="content">
+                            <h3>Digital & Marketing</h3>
+                            <p>Chennai</p>
+                            <a href="#" class="apply-btn">Apply Now</a>
+                        </div>
+                     </div>
+                </div>
+
+        
+             </div>
+              <div class="row">
+                <div class="column">
+        <!-- Card 1 -->
+                     <div class="card">
+                        <div class="icon-placeholder">
+                <!-- User icon -->
+                            <i class="fa fa-user"></i>
+                        </div>
+                        <div class="content">
+                            <h3>Civil Engineer</h3>
+                         <p>Chennai</p>
+                            <a href="#" class="apply-btn">Apply Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="column">
+        <!-- Card 2 -->
+                    <div class="card">
+                        <div class="icon-placeholder">
+                <!-- User icon -->
+                            <i class="fa fa-user"></i>
+                        </div>
+                        <div class="content">
+                            <h3>Quality Surveyor</h3>
+                            <p>Chennai</p>
+                            <a href="#" class="apply-btn">Apply Now</a>
+                        </div>
+                     </div>
+                </div>
+
+        
+             </div>
+              <div class="row">
+                <div class="column">
+        <!-- Card 1 -->
+                     <div class="card">
+                        <div class="icon-placeholder">
+                <!-- User icon -->
+                            <i class="fa fa-user"></i>
+                        </div>
+                        <div class="content">
+                            <h3>Human Resources</h3>
+                         <p>Chennai</p>
+                            <a href="#" class="apply-btn">Apply Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="column">    
+        <!-- Card 2 -->
+                    <div class="card">
+                        <div class="icon-placeholder">
+                <!-- User icon -->
+                            <i class="fa fa-user"></i>
+                        </div>
+                        <div class="content">
+                            <h3>Other</h3>
+                            <p>Chennai</p>
+                            <a href="#" class="apply-btn">Apply Now</a>
+                        </div>
+                     </div>
+                </div>
+
+        
+             </div>
+
+
+    </div>
+
+     <div class="container">
+        <div class="image-grid">
+            <div class="image-box">
+                <!-- Replace with your actual image path -->
+                <img src="c1.jpg" alt="Celebrating milestones" height="100%">
+            </div>
+            <div class="image-box">
+                 <!-- Replace with your actual image path -->
+                <img src="c2.jfif" alt="Sharing moments">
+            </div>
+            <div class="image-box">
+                 <!-- Replace with your actual image path -->
+                <img src="c3.jfif" alt="Team event">
+            </div>
+            <div class="image-box">
+                 <!-- Replace with your actual image path -->
+                <img src="c4.jpg" alt="Team in office">
+            </div>
+        </div>
+        <div class="text-content">
+            <h1>Make your Dreams Fulfill</h1>
+            <p>Celebrating milestones, sharing moments. Explore the media stories that highlight our journey of excellence.</p>
+        </div>
+    </div>
+
+
+
+    <div id="footer-placeholder"></div>
+    <script>
+        function includeHTML(file, targetId) {
+            fetch(file)
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById(targetId).innerHTML=data;
+            })
+            .catch(error => console.error('Error loading HTML:', error));
+        }
+        includeHTML('header.html','header-placeholder');
+        includeHTML('footer.html','footer-placeholder');
+    </script>
+</body>
+</html>

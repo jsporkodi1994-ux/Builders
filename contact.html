@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <style>
+        .column {
+            border: 1px solid transparent; box-shadow: 2px lightgray;border-radius: 10px;
+  float: left;
+  width: 40%;
+  padding: 10px;
+   /* Should be removed. Only for demonstration */
+}
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+.submitbut{border: 1px solid blue; color: white; border-radius: 10px;
+background-color: blue; width: 300px; height: 80px; font-size: 50px;}
+@media screen and (min-width:576px)
+{ .contacts {width: 80%;}
+    
+}
+@media screen and (min-width: 992px) {
+  .contacts {
+    width: 70%;}}
+@media screen and (min-width: 1200px) {
+  .contacts {
+    width: 90%;}}
+    .contact-info,.connect, .formfill{ border: 1px solid lightgray;
+         border-radius: 10px ; box-shadow: 2px;text-align: justify;}
+    </style>
+</head>
+<body>
+    <div id="header-placeholder"></div>
+    <div class="contacts">
+    <img src="contact.PNG" alt="contact" height="500px" width="100%">
+    <div class="row">
+        <div class="column">
+            <div class="formfill">
+            <h3>Your Perfect Dreams Start with a Conversation! </h3>
+            <form>
+                <label for="name">Full Name*</label><br>
+                <input type="text" name="name" id="name"><br>
+                <label for="no">Phone Number*</label><br>
+                <input type="tel" name="no" id="no"><br>
+                <label for="mail">Email Address*</label><br>
+                <input type="email" name="mail" id="mail"><br>
+                <label for="message">Enter your Message</label><br>
+                <textarea name="message" rows="10" columns="5"> </textarea><br>
+                <button type="submit" class="submitbut">Submit</button>
+
+            </form>
+            </div>
+        </div>
+        <div class="column">
+            <div class="contact-info">
+                <h2>Contact Information</h2>
+                <h2>Address</h2>
+                <p>Magizh Builders, Ground<br>Floor No.5 Bishop Wallers <br>Avenue Mylapore , Chennai-<br>600004, Tamilnadu</p>
+                <h2>Phone</h2>
+                <p>+91 123 456 789</p>
+                <h2>Email</h2>
+                <p>magizhbuilders@gmail.com</p>
+                <h2>Business Hours</h2>
+                <p>Mon-Sat</p>
+                <p>10.00 AM - 7.00 PM</p>
+            </div>
+            <div class="connect">
+                <h2>Connect with us</h2>
+                 <a href="URL_TO_LINKEDIN" class="fa fa-linkedin"></a>
+                  <a href="URL_TO_INSTAGRAM" class="fa fa-instagram"></a>
+                <a href="URL_TO_FACEBOOK" class="fa fa-facebook"></a>
+                <a href="URL_TO_YOUTUBE" class="fa fa-youtube"></a>
+               
+            </div>
+        </div>
+    </div>
+    </div>
+
+    <div id="footer-placeholder"></div>
+    <script>
+        function includeHTML(file, targetId) {
+            fetch(file)
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById(targetId).innerHTML=data;
+            })
+            .catch(error => console.error('Error loading HTML:', error));
+        }
+        includeHTML('header.html','header-placeholder');
+        includeHTML('footer.html','footer-placeholder');
+    </script>
+</body>
+</html>

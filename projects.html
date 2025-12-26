@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .column {
+            
+  float: left;
+  width: 40%;
+  padding: 10px;
+   /* Should be removed. Only for demonstration */
+}
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+    </style>
+</head>
+<body>
+    <div id="header-placeholder"></div>
+    <div class="projects_magizh">
+        <div class="row">
+            <div class="column">
+                <a href="residential.html">
+                    <img src="p1.png" alt="Residential">
+                    <p>Residential</p>                   
+                </a>
+            </div>
+            <div class="column">
+                <a href="commercial.html">
+                    <img src="p2.jpg" alt="Commercial">
+                    <p>Commercial</p>                   
+                </a>
+            </div>
+        </div>
+        <div class="row">
+            <div class="column">
+                <a href="luxury.html">
+                    <img src="p3.png" alt="Luxury">
+                    <p>Luxury</p>                   
+                </a>
+            </div>
+            <div class="column">
+                <a href="plot.html">
+                    <img src="p2.jpg" alt="plot">
+                    <p>Plotted Development</p>                   
+                </a>
+            </div>
+        </div>
+    </div>
+    
+
+     <div id="footer-placeholder"></div>
+    <script>
+        function includeHTML(file, targetId) {
+            fetch(file)
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById(targetId).innerHTML=data;
+            })
+            .catch(error => console.error('Error loading HTML:', error));
+        }
+        includeHTML('header.html','header-placeholder');
+        includeHTML('footer.html','footer-placeholder');
+    </script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+           .column {
+            border: 1px solid transparent; box-shadow: 2px lightgray;border-radius: 10px;
+  float: left;
+  width: 40%;
+  padding: 10px;
+   /* Should be removed. Only for demonstration */
+}
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+        .green{background-color: green;}
+        .read{ align-items: center;
+            border: 1px solid blue; background-color: blue; color: white; border-radius: 10px;}
+    </style>
+</head>
+<body>
+    <div id="header-placeholder"></div>
+    <div class="frontpage">
+        <img src="h1.png" alt="home" width="70% ">
+        <img src="h2.PNG" alt="home" width="70%">
+        <h2 style="text-align: center;">Builders Promoters</h2>
+        <p style="text-align: center;">Welcome to MAGIZH Builders, a premium builders in Chennai for luxury apartments, Homes and other buildings. We are also known for our Professional approach to construction and services.
+As one of the most Reputed builders in Chennai. We pride ourselves on delivering Quality homes to our customers at a great value .We have developed a name in the market as quality builders, Which We aim to upholdnfurther with each home we build .We are also Chennai's Leading flat Promoters.
+Browse our Completed project to understand our superior service and quality.Then Pick a beautiful home from our current and upcoming Projects section.</p>
+    <button type="submit" class="read">Read More</button>
+
+    <h2 style="text-align: center;"> ONGOING PROJECTS</h2>
+    <div class="row">
+        <div class="column">
+            <img src="p2.jpg" alt="ongoing project">
+        </div>
+        <div class="column">
+            <div class="green">
+            <h3>SAI Hardik</h3>
+            <h4 style="color: yellow;">East Tambaram</h4>
+            <ul>
+                <li>19 Apartments</li>
+                <li>99 L * Onwards</li>
+                <li>1195-1467 SQ.Ft</li>
+                <li>s+5 Floors</li>
+                <li>2 & 3 BHK</li>
+            </ul>
+            </div>
+        </div>
+    </div>
+    <div class="testimonial">
+        <h2 style="text-align: center;"> Testimonials</h2>
+        <div class="row">
+            <div class="column">
+             <img src="test1.png" alt="test 1">
+            </div>
+        <div class="column">
+             <img src="test2.png" alt="testimonial">
+        </div>
+        </div>
+       
+
+
+    </div>
+
+
+
+</div>
+
+
+     <div id="footer-placeholder"></div>
+    <script>
+        function includeHTML(file, targetId) {
+            fetch(file)
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById(targetId).innerHTML=data;
+            })
+            .catch(error => console.error('Error loading HTML:', error));
+        }
+        includeHTML('header.html','header-placeholder');
+        includeHTML('footer.html','footer-placeholder');
+    </script>
+</body>
+</html>

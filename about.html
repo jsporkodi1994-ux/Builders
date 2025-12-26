@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .column {
+            border: 1px solid transparent; box-shadow: 2px lightgray;border-radius: 10px;
+  float: left;
+  width: 24%;
+  padding: 10px;
+   /* Should be removed. Only for demonstration */
+}
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+.estate{ border: 1px solid black; background-color: black; }
+  .smallbar h2,h4{display: inline;} 
+   .smallbar{border: 1px solid rgb(6, 6, 49); border-radius: 10px; background-color: rgb(3, 3, 48); color: white;}
+   @media screen and (min-width:576px)
+{ .about_us {width: 80%;}
+    
+}
+@media screen and (min-width: 992px) {
+  .about_us {
+    width: 70%;}}
+@media screen and (min-width: 1200px) {
+  .about_us {
+    width: 90%;}}
+   
+   .vision{ padding: 300px;}
+   
+   </style>
+</head>
+<body>
+    <div id="header-placeholder"></div>
+    <div class="about_us">
+        <img src="about.PNG" alt="about" height="300px" width="100%">
+        <h2>Raising Standard with Every Projects</h2>
+        <p>We build every project on decades of trust , raising the bar high not only in wuality but also in how people experience home. </p>
+        <img src="a1.jpg" alt="mission-vision" class="vision">
+        <h2>Mission</h2>
+        <p>To consistently exceed the expectations of our investors , corporate clients and consumers by delivering longer-lasting , higher- quality construction with a focus on transparency , improved specifications, timely delivery and unwavering professionalism.</p><hr>
+        <h2>Vision</h2>
+        <p>To be a leading real estate developer, setting new benchmarks for top-notch projects and concepts across all markets, propelling the development of contemporary India, while creating outstanding value to our investors and clients.</p><hr>
+        <h2>Values</h2>
+        <p>We build residential masterpieces with the same love and detail we would devote to our own homes, emphasizing quality, standardization & attention to detail. Grounded in sound cultural values from the very beginning, we make sure each project is a reflection of the integrity that defines us.</p><hr>
+        <h2>Passion</h2>
+        <p>We pour our heart and soul in constructing homes that our customers will love forever. Supported by state-of-the-art research, the most advanced technologies, and flawless materials, we strive to provide homes that inspire warmth, comfort, and enduring luxury.</p><hr>
+        <h2 style="text-align: center;"> What we Bring To Life</h2>
+        <h3 style="text-align: center;">Magizh Builders is commited to providing its clients with a comprehensive porfolio for all their real-estate need. </h3>
+        <div class="estate">
+          <div class="row">
+            <div class="column">
+            <img src="a2.jpg" alt="Residential">
+            <h3 style="text-align: center;color: white;"> Residential</h3>
+            </div>
+        
+            <div class="column">
+            <img src="a3.jpg" alt="Residential">
+            <h3 style="text-align: center;color: white;"> Plotted Land</h3>
+            </div>
+
+            <div class="column">
+            <img src="a4.jpg" alt="Residential">
+            <h3 style="text-align: center;color: white;"> IT Company</h3>
+            </div>
+            <div class="column">
+            <img src="a5.jpg" alt="Residential">
+            <h3 style="text-align: center;color: white;"> Hospilality</h3>
+            </div>
+           </div>
+        </div>
+
+        <br>
+        <br>
+        <div class="smallbar">
+            <h4><h2>22+ </h2>    Years of Experience    <h2>1000+</h2>   Happy Families <h2>   1 Million +</h2>    area developed <h2>    300+</h2>    Projects Built </h4>
+        </div>
+    </div>
+
+
+
+    <div id="footer-placeholder"></div>
+    <script>
+        function includeHTML(file, targetId) {
+            fetch(file)
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById(targetId).innerHTML=data;
+            })
+            .catch(error => console.error('Error loading HTML:', error));
+        }
+        includeHTML('header.html','header-placeholder');
+        includeHTML('footer.html','footer-placeholder');
+    </script>
+</body>
+</html>

@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .property-card {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    max-width: 800px;
+    margin: 20px;
+}
+
+.image-section {
+    display: flex;
+    overflow: hidden;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+}
+
+.main-image {
+    flex-basis: 65%; /* Main image takes up 65% width */
+    height: auto;
+    object-fit: cover;
+}
+
+.side-image {
+    flex-basis: 35%; /* Side image takes up 35% width */
+    height: auto;
+    object-fit: cover;
+    border-left: 1px solid #eee;
+}
+
+.details-section {
+    padding: 20px 30px;
+}
+
+.title-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+h2 {
+    margin: 0;
+    color: #333;
+    font-size: 1.5em;
+}
+
+.badge {
+    background-color: #e0f7e0; /* Light green background */
+    color: #4caf50; /* Green text */
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.8em;
+    font-weight: bold;
+}
+
+.info-row {
+    display: flex;
+    gap: 25px;
+    margin-bottom: 10px;
+    color: #666;
+    font-size: 0.9em;
+}
+
+.info-row p {
+    margin: 0;
+}
+
+.info-row i {
+    margin-right: 8px;
+    color: #000;
+}
+
+.area {
+    margin: 0;
+    color: #666;
+    font-size: 0.9em;
+}
+
+/* Basic responsiveness */
+@media (max-width: 600px) {
+    .image-section {
+        flex-direction: column; /* Stacks images vertically on mobile */
+    }
+    .side-image {
+        border-left: none;
+        border-top: 1px solid #eee;
+    }
+    .info-row {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+}
+
+.column {
+            
+  float: left;
+  width: 40%;
+  padding: 10px;
+   /* Should be removed. Only for demonstration */
+}
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+    </style>
+</head>
+<body>
+    <div id="header-placeholder"></div>
+    
+    <img src="residential property.PNG" alt="Residential Property" width="60%">
+    <div class="property-card">
+        <div class="image-section">
+            <div class="row">
+                <div class="column">
+            <!-- Replace img src with your actual image paths -->
+            <img src="r1.png" alt="Building exterior view 1" class="main-image">
+            </div>
+            <div class="column">
+            <img src="r1.2.png" alt="Building exterior view 2" class="side-image">
+            </div>
+            </div>
+        </div>
+        <div class="details-section">
+            <div class="title-row">
+                <h2>Egmore</h2>
+                <span class="badge">New Launch</span>
+            </div>
+            <div class="info-row">
+                <p><i class="fas fa-bed"></i> 3 & 4 bhk</p>
+                <p><i class="fas fa-building"></i> Stilt +5 Floors</p>
+                <p><i class="fas fa-rupee-sign"></i> 99 L Onwards</p>
+            </div>
+            <p class="area">1697-2427 Sq.ft</p>
+        </div>
+    </div>
+
+     <div class="property-card">
+        <div class="image-section">
+           <div class="row">
+                <div class="column">
+            <!-- Replace img src with your actual image paths -->
+            <img src="p1.png" alt="Building exterior view 1" class="main-image">
+            </div>
+            <div class="column">
+            <img src="r2.2.png" alt="Building exterior view 2" class="side-image">
+            </div>
+            </div>
+        </div>
+        <div class="details-section">
+            <div class="title-row">
+                <h2>Thiruvanmaiyur</h2>
+                <span class="badge">Launching Shortly</span>
+            </div>
+            <div class="info-row">
+                <p><i class="fas fa-bed"></i> 3 & 4 bhk</p>
+                <p><i class="fas fa-building"></i> Stilt +5 Floors</p>
+                <p><i class="fas fa-rupee-sign"></i> 99 L Onwards</p>
+            </div>
+            <p class="area">1697-2427 Sq.ft</p>
+        </div>
+    </div>
+
+
+     <div class="property-card">
+        <div class="image-section">
+           <div class="row">
+                <div class="column">
+            <!-- Replace img src with your actual image paths -->
+            <img src="r3.png" alt="Building exterior view 1" class="main-image">
+            </div>
+            <div class="column">
+            <img src="r3.2.png" alt="Building exterior view 2" class="side-image">
+            </div>
+            </div>
+        </div>
+        <div class="details-section">
+            <div class="title-row">
+                <h2>Thiruvanmaiyur</h2>
+                <span class="badge">Launching Shortly</span>
+            </div>
+            <div class="info-row">
+                <p><i class="fas fa-bed"></i> 3 & 4 bhk</p>
+                <p><i class="fas fa-building"></i> Stilt +5 Floors</p>
+                <p><i class="fas fa-rupee-sign"></i> 99 L Onwards</p>
+            </div>
+            <p class="area">1697-2427 Sq.ft</p>
+        </div>
+    </div>
+
+     <div class="property-card">
+        <div class="image-section">
+           <div class="row">
+                <div class="column">
+            <!-- Replace img src with your actual image paths -->
+            <img src="r4.png" alt="Building exterior view 1" class="main-image">
+            </div>
+            <div class="column">
+            <img src="r4.2.png" alt="Building exterior view 2" class="side-image">
+            </div>
+            </div>
+        </div>
+        <div class="details-section">
+            <div class="title-row">
+                <h2>Thiruvanmaiyur</h2>
+                <span class="badge">New Launch</span>
+            </div>
+            <div class="info-row">
+                <p><i class="fas fa-bed"></i> 3 & 4 bhk</p>
+                <p><i class="fas fa-building"></i> Stilt +5 Floors</p>
+                <p><i class="fas fa-rupee-sign"></i> 99 L Onwards</p>
+            </div>
+            <p class="area">1697-2427 Sq.ft</p>
+        </div>
+    </div>
+
+     <div class="property-card">
+        <div class="image-section">
+          <div class="row">
+                <div class="column">
+            <!-- Replace img src with your actual image paths -->
+            <img src="r5.png" alt="Building exterior view 1" class="main-image">
+            </div>
+            <div class="column">
+            <img src="r5.2.png" alt="Building exterior view 2" class="side-image">
+            </div>
+            </div>
+        </div>
+        <div class="details-section">
+            <div class="title-row">
+                <h2>Mogappair</h2>
+                <span class="badge">New Launch</span>
+            </div>
+            <div class="info-row">
+                <p><i class="fas fa-bed"></i> 3 & 4 bhk</p>
+                <p><i class="fas fa-building"></i> Stilt +5 Floors</p>
+                <p><i class="fas fa-rupee-sign"></i> 99 L Onwards</p>
+            </div>
+            <p class="area">1697-2427 Sq.ft</p>
+        </div>
+    </div>
+
+     <div class="property-card">
+        <div class="image-section">
+          <div class="row">
+                <div class="column">
+            <!-- Replace img src with your actual image paths -->
+            <img src="p3.png" alt="Building exterior view 1" class="main-image">
+            </div>
+            <div class="column">
+            <img src="r6.2.png" alt="Building exterior view 2" class="side-image">
+            </div>
+            </div>
+        </div>
+        <div class="details-section">
+            <div class="title-row">
+                <h2>Mogappair</h2>
+                <span class="badge">Handover in 3 Months</span>
+            </div>
+            <div class="info-row">
+                <p><i class="fas fa-bed"></i> 3 & 4 bhk</p>
+                <p><i class="fas fa-building"></i> Stilt +5 Floors</p>
+                <p><i class="fas fa-rupee-sign"></i> 99 L Onwards</p>
+            </div>
+            <p class="area">1697-2427 Sq.ft</p>
+        </div>
+    </div>
+
+
+      <div id="footer-placeholder"></div>
+    <script>
+        function includeHTML(file, targetId) {
+            fetch(file)
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById(targetId).innerHTML=data;
+            })
+            .catch(error => console.error('Error loading HTML:', error));
+        }
+        includeHTML('header.html','header-placeholder');
+        includeHTML('footer.html','footer-placeholder');
+    </script>
+</body>
+</html>
